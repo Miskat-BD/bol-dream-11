@@ -1,24 +1,14 @@
 import React from 'react';
-
+import bannerMain from '../../assets/banner-main.png';
+import './banner.css'
 const Banner = () => {
     return (
-        <div
-            className="hero min-h-screen my-10 container mx-auto"
-            style={{
-                backgroundImage:
-                    "url(https://img.daisyui.com/images/stock/photo-1507358522600-9f71e620c44e.webp)",
-            }}
-        >
-            <div className="hero-overlay"></div>
-            <div className="hero-content text-neutral-content text-center">
-                <div className="max-w-md">
-                    <h1 className="mb-5 text-5xl font-bold">Hello there</h1>
-                    <p className="mb-5">
-                        Provident cupiditate voluptatem et in. Quaerat fugiat ut assumenda excepturi exercitationem
-                        quasi. In deleniti eaque aut repudiandae et a id nisi.
-                    </p>
-                    <button className="btn btn-primary">Get Started</button>
-                </div>
+        <div className="container mx-auto rounded-3xl bg-[#131313] p-8  my-16 border space-y-5 text-center flex flex-col items-center bg-img">
+            <img src={bannerMain} alt="" />
+            <h1 className='text-white text-10 font-bold'>Assemble Your Ultimate Dream 11 Cricket Team</h1>
+            <h2 className='text-white text-2xl font-medium'>Beyond Boundaries Beyond Limits</h2>
+            <div className="border-2 border-[#E7FE29] rounded-3xl p-2  w-cover flex justify-center">
+                <button className='btn bg-[#E7FE29] rounded-2xl'>Claim Free Credit</button>
             </div>
         </div>
     );
