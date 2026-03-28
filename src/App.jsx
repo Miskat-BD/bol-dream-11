@@ -6,11 +6,14 @@ import Banner from './components/Banner/Banner'
 import { Suspense, useState } from 'react'
 import { Circles } from 'react-loader-spinner'
 import { ToastContainer } from 'react-toastify'
+import Footer from './Footer/Footer'
+
+
 
 const playersPromise = axios.get('/playersData.json')
 
 function App() {
-const [coin, setCoin] = useState(50000)
+  const [coin, setCoin] = useState(50000)
   return (
     <>
       <Navbar coin={coin}></Navbar>
@@ -26,9 +29,11 @@ const [coin, setCoin] = useState(50000)
       />}>
         <Players playersPromise={playersPromise} setCoin={setCoin} coin={coin}></Players>
       </Suspense>
+        
+        <Footer/>
 
       {/* Toastify */}
-       <ToastContainer />
+      <ToastContainer />
     </>
   )
 }
